@@ -1,4 +1,3 @@
-// type ของข้อมูล (จาก Lab 2 ให้ไว้ ไม่ต้องแก้)
 export type Status = "available" | "borrowed";
 
 export interface Equipment {
